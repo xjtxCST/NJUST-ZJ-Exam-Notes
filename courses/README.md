@@ -31,7 +31,7 @@
 | 专业基础课 | [单片机](%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE/%E5%8D%95%E7%89%87%E6%9C%BA/README.md) | 459 份资料 |
 | 专业课 | [嵌入式系统](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/README.md) | 23 份资料 |
 | 专业课 | [传感器技术](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E4%BC%A0%E6%84%9F%E5%99%A8%E6%8A%80%E6%9C%AF/README.md) | 16 份资料 |
-| 专业基础课 | [数据库系统](%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/README.md) | 19 份资料 |
+| 专业基础课 | [数据库系统](%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/README.md) | 26 份资料 |
 | 专业课 | [Hadoop](%E4%B8%93%E4%B8%9A%E8%AF%BE/Hadoop/README.md) | 1 份资料 |
 | 专业课 | [Linux](%E4%B8%93%E4%B8%9A%E8%AF%BE/Linux/README.md) | 1 份资料 |
 | 专业课 | [UML](%E4%B8%93%E4%B8%9A%E8%AF%BE/UML/README.md) | 6 份资料 |
@@ -40,7 +40,7 @@
 | 专业课 | [数据挖掘](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98/README.md) | 1 份资料 |
 | 专业课 | [机器学习](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/README.md) | 2 份资料 |
 | 专业课 | [计算机组成原理](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/README.md) | 11 份资料 |
-| 专业课 | [软件工程方法学](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E6%96%B9%E6%B3%95%E5%AD%A6/README.md) | 15 份资料 |
+| 专业课 | [软件工程方法学](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E6%96%B9%E6%B3%95%E5%AD%A6/README.md) | 17 份资料 |
 | 专业课 | [软件架构与设计模式](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E4%B8%8E%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/README.md) | 1 份资料 |
 | 专业基础课 | [电磁场与电磁波](%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE/%E7%94%B5%E7%A3%81%E5%9C%BA%E4%B8%8E%E7%94%B5%E7%A3%81%E6%B3%A2/README.md) | 4 份资料，含复习提纲和 3 套复习题 |
 | 专业基础课 | [数字信号处理](%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%AD%97%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/README.md) | 3 份资料 |
